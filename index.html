@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lube Kitchens Lebanon | Cucine Lube – Zouk Mosbeh</title>
+<style>
+:root{--bg:#fff;--bg2:#f4f2ef;--ink:#1a1a1a;--mute:#6b6b6b;--line:#e3e0db;--red:#d3202b;--dark:#141414;--onred:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121212;--bg2:#1b1b1b;--ink:#f2f2f2;--mute:#a0a0a0;--line:#2c2c2c;--red:#ef4650;--dark:#0a0a0a}}
+:root[data-theme="dark"]{--bg:#121212;--bg2:#1b1b1b;--ink:#f2f2f2;--mute:#a0a0a0;--line:#2c2c2c;--red:#ef4650;--dark:#0a0a0a}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px);scroll-behavior:smooth}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font-family:"Helvetica Neue",Helvetica,Arial,"Segoe UI",Tahoma,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:60}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--bg);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 4vw;height:70px}
+.logo{font-weight:800;font-size:28px;letter-spacing:.12em;color:var(--red)}
+.logo small{display:block;font-size:9px;letter-spacing:.3em;color:var(--mute);font-weight:500;margin-top:-4px}
+nav{display:flex;gap:28px;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+nav a:hover{color:var(--red)}
+.tools{display:flex;gap:10px;align-items:center}
+.btn{display:inline-block;border:1px solid var(--ink);padding:13px 28px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;background:none;color:var(--ink);font-family:inherit}
+.btn:hover{background:var(--ink);color:var(--bg)}
+.btn.red{background:var(--red);border-color:var(--red);color:var(--onred)}.btn.red:hover{opacity:.88;background:var(--red);color:var(--onred)}
+.lang{padding:7px 14px;font-size:13px}
+@media(max-width:860px){nav{display:none}}
+.hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:#1b1b1b}
+.slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;animation:fade 16s infinite}
+.slide.s1{background-image:url(images/hero-1.jpg);opacity:1}
+.slide.s2{background-image:url(images/hero-2.jpg);animation-delay:8s}
+@keyframes fade{0%{opacity:0}8%{opacity:1}50%{opacity:1}58%{opacity:0}100%{opacity:0}}
+.slide.s1{animation-name:fade1}
+@keyframes fade1{0%{opacity:1}42%{opacity:1}50%{opacity:0}92%{opacity:0}100%{opacity:1}}
+@media(prefers-reduced-motion:reduce){.slide{animation:none}.slide.s2{display:none}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(0,0,0,.62),rgba(0,0,0,.15) 70%),linear-gradient(0deg,rgba(0,0,0,.55),transparent 55%)}
+.hero .in{position:relative;z-index:2;padding:0 4vw 9vh;max-width:760px}
+.eyebrow{font-size:12px;letter-spacing:.3em;text-transform:uppercase;opacity:.85}
+h1{font-size:clamp(38px,6vw,76px);font-weight:300;line-height:1.05;margin:14px 0 22px;letter-spacing:-.01em}
+h1 b{font-weight:700}
+.hero p{max-width:480px;opacity:.88;margin-bottom:30px}
+.hero .btn{border-color:#fff;color:#fff}.hero .btn:hover{background:#fff;color:#111}.hero .btn.red{border-color:var(--red);background:var(--red)}
+section{padding:96px 4vw}
+.alt{background:var(--bg2)}
+.head{max-width:640px;margin-bottom:48px}
+.head .eyebrow{color:var(--red)}
+h2{font-size:clamp(28px,3.6vw,44px);font-weight:300;line-height:1.15;margin-top:10px}
+.head p{color:var(--mute);margin-top:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
+.card{position:relative;aspect-ratio:3/4;display:flex;align-items:flex-end;padding:26px;color:#fff;overflow:hidden}
+.card::before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.65),transparent 55%);transition:.4s}
+.card:hover::before{background:linear-gradient(0deg,rgba(211,32,43,.75),transparent 70%)}
+.card h3{position:relative;font-weight:400;font-size:22px}
+.card span{position:relative;display:block;font-size:12px;letter-spacing:.15em;text-transform:uppercase;opacity:.8;margin-bottom:4px}
+.card{background-size:cover;background-position:center}.c1{background-image:url(images/kitchen-modern.jpg)}.c2{background-image:url(images/kitchen-classic.jpg)}.c3{background-image:url(images/kitchen-custom.jpg)}.c4{background-image:url(images/living.jpg)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+@media(max-width:860px){.split{grid-template-columns:1fr;gap:34px}section{padding:64px 5vw}}
+.pic{aspect-ratio:4/3;background:url(images/showroom.jpg) center/cover;position:relative;overflow:hidden}
+.pic .tag{position:absolute;z-index:1;left:20px;bottom:20px;background:var(--bg);color:var(--ink);padding:10px 16px;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.split p{color:var(--mute);margin:16px 0}
+.stats{display:flex;gap:40px;margin-top:28px;flex-wrap:wrap}
+.stats div{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.stats strong{display:block;font-size:32px;font-weight:300;color:var(--red);letter-spacing:0}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:0;border-top:1px solid var(--line)}
+.svc div{padding:30px 26px 30px 0;border-bottom:1px solid var(--line)}
+.svc h3{font-size:18px;font-weight:500;margin-bottom:10px}
+.svc li{list-style:none;color:var(--mute);font-size:14px;padding:3px 0}
+.svc li::before{content:"— ";color:var(--red)}
+.brands{display:flex;gap:14px;flex-wrap:wrap;margin-top:20px}
+.brands span{border:1px solid var(--line);padding:10px 20px;font-size:12px;letter-spacing:.18em;text-transform:uppercase}
+.rev{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
+.rev blockquote{background:var(--bg);border:1px solid var(--line);padding:30px}
+.stars{color:var(--red);letter-spacing:.2em;margin-bottom:12px}
+.rev cite{display:block;margin-top:16px;font-style:normal;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.cedar{height:3px;background:linear-gradient(90deg,var(--red) 0 33%,var(--bg) 33% 36%,#2f7d4f 36% 100%);margin-bottom:0}
+form{display:grid;gap:14px}
+input,select,textarea{width:100%;padding:14px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit}
+.hours{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}
+.hours td{padding:8px 0;border-bottom:1px solid var(--line)}.hours td:last-child{text-align:end;color:var(--mute)}
+.info p{color:var(--ink);margin:12px 0}
+footer{background:var(--dark);color:#cfcfcf;padding:56px 4vw 36px;font-size:13px}
+footer .row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:30px}
+footer .logo{font-size:24px}
+footer small{display:block;margin-top:34px;color:#8a8a8a}
+.wa{position:fixed;inset-inline-end:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:55;background:#25a244;color:#fff;padding:14px 20px;border-radius:40px;font-size:13px;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+[dir="rtl"] .eyebrow,[dir="rtl"] nav,[dir="rtl"] .btn,[dir="rtl"] .stats div,[dir="rtl"] .brands span,[dir="rtl"] .card span,[dir="rtl"] .rev cite{letter-spacing:0}
+[dir="rtl"] h1,[dir="rtl"] h2{line-height:1.35}
+[lang="ar"] .en,[lang="en"] .ar{display:none}
+</style>
+</head>
+<body>
+<header>
+  <a href="#top" class="logo">LUBE<small><span class="en">KITCHENS LEBANON</span><span class="ar">مطابخ لوبي لبنان</span></small></a>
+  <nav>
+    <a href="#collections"><span class="en">Kitchens</span><span class="ar">المطابخ</span></a>
+    <a href="#about"><span class="en">About</span><span class="ar">من نحن</span></a>
+    <a href="#services"><span class="en">Services</span><span class="ar">خدماتنا</span></a>
+    <a href="#reviews"><span class="en">Reviews</span><span class="ar">آراء الزبائن</span></a>
+    <a href="#contact"><span class="en">Showroom</span><span class="ar">المعرض</span></a>
+  </nav>
+  <div class="tools">
+    <button class="btn lang" id="lang" aria-label="Language">عربي</button>
+    <a href="#contact" class="btn red"><span class="en">Book a visit</span><span class="ar">احجز زيارة</span></a>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="slide s1" role="img" aria-label="Lube kitchen"></div><div class="slide s2" aria-hidden="true"></div>
+  <div class="in">
+    <div class="eyebrow"><span class="en">Cucine Lube · Made in Italy · Now in Lebanon</span><span class="ar">كوتشينه لوبي · صُنع في إيطاليا · الآن في لبنان</span></div>
+    <h1><span class="en">The Italian kitchen,<br><b>made for Lebanese living.</b></span><span class="ar">المطبخ الإيطالي،<br><b>مصمَّم لحياتنا اللبنانية.</b></span></h1>
+    <p><span class="en">Where the family gathers, the table is full and the coffee never stops. We bring Lube’s Italian craftsmanship to the heart of your home.</span><span class="ar">حيث تجتمع العائلة وتمتلئ المائدة وتدور القهوة. نقدّم لكم حرفية لوبي الإيطالية في قلب منزلكم.</span></p>
+    <a href="#collections" class="btn red"><span class="en">Discover the kitchens</span><span class="ar">اكتشفوا المطابخ</span></a>
+    <a href="#contact" class="btn"><span class="en">Visit the showroom</span><span class="ar">زوروا المعرض</span></a>
+  </div>
+</div>
+<div class="cedar"></div>
+
+<section id="collections">
+  <div class="head"><div class="eyebrow"><span class="en">Collections</span><span class="ar">المجموعات</span></div>
+  <h2><span class="en">Every style, one standard of quality</span><span class="ar">كل الأساليب، بمعيار جودة واحد</span></h2>
+  <div class="brands"><span>Cucine Lube</span><span>Creo Kitchens</span><span>Arredo Kitchens</span></div></div>
+  <div class="grid">
+    <a href="#contact" class="card c1"><div><span><span class="en">Contemporary</span><span class="ar">عصري</span></span><h3><span class="en">Modern Kitchens</span><span class="ar">مطابخ مودرن</span></h3></div></a>
+    <a href="#contact" class="card c2"><div><span><span class="en">Timeless</span><span class="ar">خالد</span></span><h3><span class="en">Classic Kitchens</span><span class="ar">مطابخ كلاسيك</span></h3></div></a>
+    <a href="#contact" class="card c3"><div><span><span class="en">Made to measure</span><span class="ar">حسب القياس</span></span><h3><span class="en">Custom Design</span><span class="ar">تصميم خاص</span></h3></div></a>
+    <a href="#contact" class="card c4"><div><span><span class="en">Whole home</span><span class="ar">للمنزل كاملاً</span></span><h3><span class="en">Living &amp; Bedroom</span><span class="ar">صالون وغرف نوم</span></h3></div></a>
+  </div>
+</section>
+
+<section id="about" class="alt">
+  <div class="split">
+    <div class="pic"><div class="tag"><span class="en">Showroom · Zouk Mosbeh</span><span class="ar">المعرض · زوق مكايل</span></div></div>
+    <div>
+      <div class="eyebrow" style="color:var(--red)"><span class="en">About us</span><span class="ar">من نحن</span></div>
+      <h2><span class="en">Italian design, Lebanese hospitality</span><span class="ar">تصميم إيطالي، وضيافة لبنانية</span></h2>
+      <p><span class="en">Lube Kitchens Lebanon is the official home of Cucine Lube, one of Italy’s leading kitchen makers. Our team plans, delivers and installs every project, so your kitchen is built for real Lebanese cooking: generous workspaces, smart storage and finishes that last.</span><span class="ar">لوبي كيتشنز لبنان هو الممثل الرسمي لكوتشينه لوبي، إحدى أبرز شركات المطابخ في إيطاليا. يتولى فريقنا التخطيط والتوصيل والتركيب لتحصلوا على مطبخ مناسب للطبخ اللبناني الحقيقي: مساحات عمل واسعة، تخزين ذكي وتشطيبات تدوم.</span></p>
+      <div class="stats"><div><strong>5.0</strong><span class="en">Google rating</span><span class="ar">تقييم غوغل</span></div><div><strong>100%</strong><span class="en">Made in Italy</span><span class="ar">صناعة إيطالية</span></div><div><strong>3</strong><span class="en">Brands</span><span class="ar">علامات</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="head"><div class="eyebrow"><span class="en">Services</span><span class="ar">خدماتنا</span></div>
+  <h2><span class="en">From first sketch to final installation</span><span class="ar">من أول رسم حتى آخر تركيب</span></h2></div>
+  <div class="svc">
+    <div><h3><span class="en">Kitchens</span><span class="ar">المطابخ</span></h3><ul>
+      <li><span class="en">Custom kitchen design</span><span class="ar">تصميم مطابخ خاص</span></li>
+      <li><span class="en">Modern &amp; classic kitchens</span><span class="ar">مطابخ مودرن وكلاسيك</span></li>
+      <li><span class="en">Custom kitchen cabinets</span><span class="ar">خزائن مطبخ حسب الطلب</span></li>
+      <li><span class="en">Italian kitchen furniture</span><span class="ar">أثاث مطبخ إيطالي</span></li>
+      <li><span class="en">Delivery &amp; installation</span><span class="ar">توصيل وتركيب</span></li></ul></div>
+    <div><h3><span class="en">Living &amp; Dining</span><span class="ar">الصالون والسفرة</span></h3><ul>
+      <li><span class="en">Living room furniture</span><span class="ar">أثاث غرفة جلوس</span></li>
+      <li><span class="en">Custom TV units &amp; wall units</span><span class="ar">وحدات تلفزيون مخصصة</span></li>
+      <li><span class="en">Dining tables &amp; chairs</span><span class="ar">طاولات وكراسي سفرة</span></li>
+      <li><span class="en">Custom wooden furniture</span><span class="ar">أثاث خشبي حسب الطلب</span></li>
+      <li><span class="en">Delivery &amp; installation</span><span class="ar">توصيل وتركيب</span></li></ul></div>
+    <div><h3><span class="en">Bedrooms</span><span class="ar">غرف النوم</span></h3><ul>
+      <li><span class="en">Complete bedroom furniture</span><span class="ar">غرف نوم كاملة</span></li>
+      <li><span class="en">Beds, bedside tables &amp; dressers</span><span class="ar">أسرّة وكومودينات وتسريحات</span></li>
+      <li><span class="en">Custom wardrobes</span><span class="ar">خزائن ملابس حسب الطلب</span></li>
+      <li><span class="en">Walk-in closets</span><span class="ar">غرف ملابس (Walk-in)</span></li>
+      <li><span class="en">Installation</span><span class="ar">تركيب</span></li></ul></div>
+  </div>
+</section>
+
+<section id="reviews" class="alt">
+  <div class="head"><div class="eyebrow"><span class="en">Reviews</span><span class="ar">آراء الزبائن</span></div>
+  <h2><span class="en">Rated 5.0 on Google</span><span class="ar">تقييم 5.0 على غوغل</span></h2></div>
+  <div class="rev">
+    <blockquote><div class="stars">★★★★★</div><p style="font-size:26px">فخامة</p><cite>Khaled Assaad · Local Guide</cite></blockquote>
+    <blockquote><div class="stars">★★★★★</div><p><span class="en">Five stars for Lube Kitchens Lebanon.</span><span class="ar">خمس نجوم لوبي كيتشنز لبنان.</span></p><cite>Georges Ibrahim</cite></blockquote>
+    <blockquote><div class="stars">★★★★★</div><p><span class="en">Five stars from a long-time client.</span><span class="ar">خمس نجوم من زبون قديم.</span></p><cite>L B</cite></blockquote>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="split" style="align-items:start">
+    <div class="info">
+      <div class="eyebrow" style="color:var(--red)"><span class="en">Showroom</span><span class="ar">المعرض</span></div>
+      <h2><span class="en">Come and see it in person</span><span class="ar">تعالوا وشاهدوها بأنفسكم</span></h2>
+      <p><b><span class="en">Hokayem Center, Zouk Mosbeh, Lebanon</span><span class="ar">مركز الحكيّم، زوق مكايل، لبنان</span></b><br><a href="https://www.google.com/maps/search/?api=1&query=Lube+Kitchens+Lebanon+Zouk+Mosbeh" target="_blank" rel="noopener" style="color:var(--red)"><span class="en">Get directions →</span><span class="ar">الاتجاهات ←</span></a></p>
+      <p><a href="tel:+96170235486" dir="ltr">+961 70 235 486</a></p>
+      <table class="hours">
+        <tr><td><span class="en">Monday – Friday</span><span class="ar">الإثنين – الجمعة</span></td><td dir="ltr">9 AM – 6 PM</td></tr>
+        <tr><td><span class="en">Saturday</span><span class="ar">السبت</span></td><td dir="ltr">9 AM – 1 PM</td></tr>
+        <tr><td><span class="en">Sunday</span><span class="ar">الأحد</span></td><td><span class="en">Closed</span><span class="ar">مغلق</span></td></tr>
+      </table>
+    </div>
+    <form id="f">
+      <input id="n" required placeholder="Name · الاسم">
+      <input id="p" required type="tel" placeholder="Phone · الهاتف">
+      <select id="t"><option>Kitchen · مطبخ</option><option>Living room · صالون</option><option>Bedroom · غرفة نوم</option><option>Wardrobe / Walk-in · خزائن</option></select>
+      <textarea id="m" rows="4" placeholder="Tell us about your project · أخبرونا عن مشروعكم"></textarea>
+      <button class="btn red" type="submit"><span class="en">Send via WhatsApp</span><span class="ar">أرسل عبر واتساب</span></button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="row">
+    <div class="logo">LUBE<small><span class="en">KITCHENS LEBANON</span><span class="ar">مطابخ لوبي لبنان</span></small></div>
+    <div>Hokayem Center, Zouk Mosbeh<br><span dir="ltr">+961 70 235 486</span><br><a href="https://www.cucinelube.it/" target="_blank" rel="noopener">cucinelube.it</a></div>
+  </div>
+  <small>© 2026 Lube Kitchens Lebanon · Cucine Lube Lebanon</small>
+</footer>
+<a class="wa" href="https://wa.me/96170235486" target="_blank" rel="noopener"><span class="en">WhatsApp us</span><span class="ar">تواصل واتساب</span></a>
+
+<script>
+var h=document.documentElement,b=document.getElementById('lang');
+b.onclick=function(){var ar=h.lang!=='ar';h.lang=ar?'ar':'en';h.dir=ar?'rtl':'ltr';b.textContent=ar?'EN':'عربي'};
+document.getElementById('f').onsubmit=function(e){e.preventDefault();
+var g=function(i){return document.getElementById(i).value};
+var t='Hello Lube Lebanon, I am '+g('n')+' ('+g('p')+'). Interested in: '+g('t')+'. '+g('m');
+window.open('https://wa.me/96170235486?text='+encodeURIComponent(t),'_blank')};
+</script>
+</body>
+</html>
